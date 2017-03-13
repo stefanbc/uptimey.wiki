@@ -1,4 +1,4 @@
-Settings
+Settings - deprecated
 ===
 
 If you want to modify the way uptimey behaves and looks you can use the `client/bin/settings.json` file. This file once modified will adjust various things.
